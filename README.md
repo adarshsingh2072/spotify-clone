@@ -13,4 +13,8 @@ A frontend replica of the Spotify web player user interface, focusing on clean l
 ## 📂 How to View Code Locally
 1. Clone the repository:
 ```bash
-   git clone [https://github.com/adarshsingh2072/spotify-clone.git](https://github.com/adarshsingh2072/spotify-clone.git)
+GitHub Repository URL:
+[https://github.com/adarshsingh2072/spotify-clone](https://github.com/adarshsingh2072/spotify-clone)
+
+Live Demo URL:
+[https://adarshsingh2072.github.io/spotify-clone/](https://adarshsingh2072.github.io/spotify-clone/)
