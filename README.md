@@ -17,4 +17,4 @@ GitHub Repository URL:
 [https://github.com/adarshsingh2072/spotify-clone](https://github.com/adarshsingh2072/spotify-clone)
 
 Live Demo URL:
-[https://adarshsingh2072.github.io/spotify-clone/](https://adarshsingh2072.github.io/spotify-clone/)
+https://adarshsingh2072.github.io/music-player/
